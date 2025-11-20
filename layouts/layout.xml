@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk" version="4.0"/>
+
+  <!-- Main Application Window -->
+  <object class="GtkApplicationWindow" id="main_window">
+    <property name="title">GTK Demo</property>
+    <property name="default-width">1000</property>
+    <property name="default-height">700</property>
+
+    <!-- Parent vertical layout -->
+    <child>
+      <object class="GtkBox">
+        <property name="orientation">horizontal</property>
+        <style>
+            <class name="container"/>
+        </style>
+
+        <child>
+            <object class="GtkBox">
+                <property name="orientation">vertical</property>
+                <property name="width-request">400</property>
+                <style>
+                    <class name="message-list"/>
+                </style>
+
+                <child>
+                  <object class="GtkBox">
+                    <property name="orientation">vertical</property>
+                    <property name="margin-top">10</property>
+                    <property name="margin-bottom">20</property>
+
+                    <child>
+                      <object class="GtkLabel">
+                        <property name="halign">start</property>
+                        <property name="margin-bottom">20</property>
+                        <property name="label">Inbox</property>
+                        <style>
+                          <class name="text-style-3" />
+                        </style>
+                      </object>
+                    </child>
+
+                    <child>
+                      <object class="GtkEntry">
+                        <property name="placeholder-text">Search...</property>
+                        <property name="width-request">400</property>
+                        <style>
+                          <class name="search-entry" />
+                        </style>
+                      </object>
+                    </child>
+                  </object>
+                </child>
+
+                <child>
+                    <object class="GtkScrolledWindow">
+                        <property name="hscrollbar-policy">automatic</property>
+                        <property name="vscrollbar-policy">automatic</property>
+
+                        <child>
+                            <object class="GtkBox" id="message_list">
+                                <property name="orientation">vertical</property>
+                                <property name="vexpand">true</property>
+                                <property name="valign">fill</property>
+                            </object>
+                        </child>
+                    </object>
+                </child>
+            </object>
+        </child>
+
+        <child>
+          <object class="GtkBox" id="details">
+            <property name="orientation">vertical</property>
+            <property name="hexpand">true</property>
+            <property name="vexpand">true</property>
+            <property name="valign">fill</property>
+            <property name="margin-start">7</property>
+            <style>
+              <class name="details-container"/>
+            </style>
+
+          </object>
+        </child>
+
+      </object>
+    </child>
+  </object>
+
+</interface>

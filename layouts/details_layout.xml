@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk" version="4.0"/>
+
+    <object class="GtkBox" id="details_container">
+      <property name="orientation">vertical</property>
+      <property name="hexpand">true</property>
+      <property name="vexpand">true</property>
+      <property name="valign">fill</property>
+
+      <child>
+        <object class="GtkBox">
+          <property name="orientation">horizontal</property>
+          <style>
+            <class name="header-container" />
+          </style>
+
+          <child>
+            <object class="GtkButton">
+              <property name="width-request">40</property>
+              <property name="height-request">40</property>
+
+              <style>
+                <class name="action-button" />
+              </style>
+
+              <child>
+                <object class="GtkImage">
+                  <property name="file">assets/reply.svg</property>
+                </object>
+              </child>
+            </object>
+          </child>
+
+          <child>
+            <object class="GtkButton">
+              <property name="width-request">40</property>
+              <property name="height-request">40</property>
+
+              <style>
+                <class name="action-button" />
+              </style>
+
+              <child>
+                <object class="GtkImage">
+                  <property name="file">assets/pin.svg</property>
+                </object>
+              </child>
+            </object>
+          </child>
+
+          <child>
+            <object class="GtkButton">
+              <property name="width-request">40</property>
+              <property name="height-request">40</property>
+
+              <style>
+                <class name="action-button" />
+              </style>
+
+              <child>
+                <object class="GtkImage">
+                  <property name="file">assets/star.svg</property>
+                </object>
+              </child>
+            </object>
+          </child>
+
+          <child>
+            <object class="GtkButton">
+              <property name="width-request">40</property>
+              <property name="height-request">40</property>
+
+              <style>
+                <class name="action-button" />
+              </style>
+
+              <child>
+                <object class="GtkImage">
+                  <property name="file">assets/print.svg</property>
+                </object>
+              </child>
+            </object>
+          </child>
+
+          <child>
+            <object class="GtkButton">
+              <property name="width-request">40</property>
+              <property name="height-request">40</property>
+
+              <style>
+                <class name="action-button" />
+              </style>
+
+              <child>
+                <object class="GtkImage">
+                  <property name="file">assets/delete.svg</property>
+                </object>
+              </child>
+            </object>
+          </child>
+
+        </object>
+      </child>
+
+      <child>
+        <object class="GtkBox">
+          <property name="orientation">vertical</property> 
+          <style>
+            <class name="data-container" />
+          </style>
+
+          <child>
+            <object class="GtkLabel" id="created_date">
+              <property name="halign">start</property>
+              <property name="margin-bottom">10</property>
+              <style>
+                <class name="text-style-2" />
+              </style>
+              <property name="label"></property>
+            </object>
+          </child>
+
+          <child>
+            <object class="GtkLabel" id="subject">
+              <property name="halign">start</property>
+              <style>
+                <class name="text-style-3" />
+              </style>
+              <property name="label"></property>
+            </object>
+          </child>
+        </object>
+      </child>
+
+      <child>
+        <object class="GtkBox">
+          <property name="orientation">horizontal</property> 
+          <property name="height-request">70</property>
+          <style>
+            <class name="data-container" />
+          </style>
+
+          <child>
+            <object class="GtkBox">
+              <property name="orientation">horizontal</property> 
+              <property name="width-request">50</property>
+              <property name="height-request">50</property>
+          
+              <child>
+                <object class="GtkPicture" id="profile_image">
+                  <property name="halign">start</property>
+                </object>
+              </child>
+            </object>
+          </child>
+
+          <child>
+            <object class="GtkBox">
+              <property name="orientation">vertical</property> 
+              <property name="valign">center</property>
+              <property name="margin-start">10</property>
+              <child>
+                <object class="GtkLabel" id="user">
+                  <property name="halign">start</property>
+                  <style>
+                    <class name="text-style-3" />
+                  </style>
+                  <property name="label"></property>
+                </object>
+              </child>
+
+              <child>
+                <object class="GtkLabel" id="email">
+                  <property name="halign">start</property>
+                  <style>
+                    <class name="text-style-2" />
+                  </style>
+                  <property name="label"></property>
+                </object>
+              </child>
+            </object>
+          </child>
+
+        </object>
+      </child>
+
+      <child>
+        <object class="GtkBox">
+          <property name="orientation">vertical</property> 
+          <style>
+            <class name="data-container" />
+          </style>
+
+          <child>
+            <object class="GtkLabel" id="message_body">
+              <property name="halign">start</property>
+              <property name="wrap">true</property>
+              <property name="wrap-mode">word</property>
+              <style>
+                <class name="text-style-2" />
+              </style>
+              <property name="label"></property>
+            </object>
+          </child>
+        </object>
+      </child>
+
+    </object>
+
+</interface>

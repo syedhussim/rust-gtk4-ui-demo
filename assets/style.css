@@ -1,0 +1,80 @@
+.container {
+    background-color: #fff;
+    padding: 5px;
+}
+
+.text-style-1 {
+    color:#000;
+    font-weight: 600;
+}
+.text-style-2 {
+    color:#696e76;
+    font-weight: 500;
+}
+.text-style-3 {
+    color:#000;
+    font-weight: 700;
+    font-size: 19px;
+}
+.text-style-4 {
+    color:#a8b7c3;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.message-list {
+    background-color: #f2f3fa;
+    padding:10px;
+    border-radius: 5px;
+}
+
+.message_item {
+    background-color: #fff;
+    border-left: 3px solid #fff;
+    padding:10px 15px;
+    border-radius: 5px;
+    margin-bottom: 2px;
+}
+.message_item:hover {
+    background-color: #e4d9fa;
+    border-left: 3px solid #6328f7;
+}
+
+.circular-image {
+    border-radius: 50%;
+}
+
+.details-container {
+    background-color: #f2f3fa;
+    border-radius: 5px;
+}
+
+.header-container, .data-container {
+    border-bottom: 1px solid #e3e7eb;
+    padding:5px;
+}
+
+.data-container {
+    padding:15px 20px;
+}
+
+.action-button {
+    background: #f2f3fa;
+    border:0px;
+    padding:10px;
+    border-radius: 100%;
+}
+.action-button:hover {
+    background-color: #fff;
+}
+
+.search-entry {
+    background-color: #fff;
+    border:2px solid #e3e7eb;
+    padding:10px;
+    border-radius: 4px;
+    color:#222;
+    outline: none;
+    font-weight: 600;
+    font-size: 17px;
+}
